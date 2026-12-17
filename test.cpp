@@ -1,11 +1,9 @@
 #include <iostream>
 #include <cassert>
 #include "Vector.h"
-
 using namespace std;
 
 int main() {
-
     Vector v;
     assert(create(&v, sizeof(int)) == 1);
 

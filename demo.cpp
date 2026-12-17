@@ -6,7 +6,6 @@ struct Student {
     int id;
     float cgpa;
 };
-
 int main() {
     Vector students;
     if (create(&students, sizeof(Student)) == 0) {

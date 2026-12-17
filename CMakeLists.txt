@@ -4,4 +4,6 @@ set(CMAKE_CXX_STANDARD 11)
 add_executable(C-StyleVector
         vector.cpp
         demo.cpp
+        main.cpp
+        test.cpp
 )

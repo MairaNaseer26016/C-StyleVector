@@ -142,5 +142,6 @@ int main() {
     cout<<endl;
 
     destroy(&vector2);
+
     return 0;
 }
