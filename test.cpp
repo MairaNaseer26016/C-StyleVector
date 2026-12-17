@@ -6,7 +6,6 @@ using namespace std;
 int main() {
     Vector v;
     assert(create(&v, sizeof(int)) == 1);
-
     int result;
     int value = 50;
 

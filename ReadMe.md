@@ -1,8 +1,8 @@
 C-Style Vector
 
 Members: 
-Maira Naseer - BSAI26016
-Waleed Bin Yasir - BSAI26063
+1. Maira Naseer - BSAI26016
+2. Waleed Bin Yasir - BSAI26063
 
 Project Overview
 
